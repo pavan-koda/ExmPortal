@@ -1,0 +1,20 @@
+{
+    "type": "multi-section",
+    "sectionCount": 2,
+    "section1": {
+        "filename": "SQL_Technical_Interview.csv",
+        "examName": "SQL Technical Interview",
+        "totalQuestions": "39",
+        "numToShow": "20",
+        "passPercentage": "70",
+        "mode": "random"
+    },
+    "section2": {
+        "filename": "Technical_Interview.csv",
+        "examName": "Technical Interview",
+        "totalQuestions": "505",
+        "numToShow": "40",
+        "passPercentage": "70",
+        "mode": "random"
+    }
+}

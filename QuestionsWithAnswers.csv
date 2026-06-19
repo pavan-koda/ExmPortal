@@ -1,0 +1,505 @@
+What is Object-Oriented Programming (OOP)?	A programming paradigm based on objects and classes.
+What is a class?	A blueprint for creating objects.
+What is an object?	An instance of a class.
+What is encapsulation?	Hiding internal data and providing access via methods.
+What is inheritance?	Mechanism where one class acquires properties of another.
+What is polymorphism?	Same function/method behaving differently based on context.
+What is abstraction?	Hiding complex implementation and showing only essentials.
+What is a constructor?	A special method called when an object is created.
+What is a destructor?	A special method called when an object is destroyed.
+What is a method?	A function defined inside a class.
+What is an instance variable?	Variable unique to each object.
+What is a class variable?	Variable shared among all instances of a class.
+What is method overloading?	Defining multiple methods with the same name but different parameters.
+What is method overriding?	Subclass provides its own implementation of a superclass method.
+What is a static method?	Method that belongs to the class, not any object.
+What is a class method?	Method that takes the class as the first argument.
+What is a private variable?	Variable accessible only within the class.
+What is a protected variable?	Variable accessible within the class and subclasses.
+What is a public variable?	Variable accessible from anywhere.
+What is a getter method?	Method used to access private variables.
+What is a setter method?	Method used to modify private variables.
+What is multiple inheritance?	When a class inherits from more than one class.
+What is single inheritance?	When a class inherits from only one class.
+What is multilevel inheritance?	When a class inherits from a derived class, forming a chain.
+What is hierarchical inheritance?	Multiple classes inherit from the same base class.
+What is hybrid inheritance?	Combination of two or more types of inheritance.
+What is an abstract class?	A class that cannot be instantiated and may contain abstract methods.
+What is an interface?	A blueprint with only method declarations (no implementation).
+What is a virtual function?	Method in a base class that can be overridden in a derived class.
+What is dynamic binding (late binding)?	Method call is resolved at runtime.
+What is static binding (early binding)?	Method call is resolved at compile time.
+What is composition in OOP?	A class contains objects of another class as members.
+What is aggregation in OOP?	A class contains references to objects of another class (weaker relationship than composition).
+What is coupling?	Degree of dependency between classes/modules.
+What is cohesion?	Extent to which a class/module focuses on a single task.
+What is self in Python?	Reference to the current object instance.
+What is super in Python/Java?	Used to access parent class methods or constructors.
+What is an abstract method?	Method declared without implementation in an abstract class.
+What is overriding vs overloading?	Overriding: subclass redefines parent method; Overloading: same method name, different parameters.
+What is constructor overloading?	Multiple constructors with different parameter lists.
+What is a copy constructor?	Creates a new object as a copy of an existing object.
+What is operator overloading?	Defining operators for user-defined classes.
+What is a friend function in C++?	Function that can access private/protected members of a class.
+What is the difference between composition and inheritance?	Inheritance is "is-a" relationship, composition is "has-a" relationship.
+What is a singleton class?	Class that allows only one instance to be created.
+What is object cloning?	Creating a duplicate of an object with same properties.
+What is an interface vs abstract class?	Interface: only method declarations; Abstract class: can have implemented and abstract methods.
+What is encapsulation vs abstraction?	Encapsulation hides data, abstraction hides implementation.
+What is the difference between class and object?	Class is blueprint, object is instance.
+What is message passing in OOP?	Objects communicate by calling each other’s methods.
+What is a namespace in OOP?	Scope that holds identifiers to avoid conflicts.
+What is a design pattern?	A reusable solution to a common software problem.
+What is the Singleton pattern?	A design pattern that ensures only one instance of a class.
+What is the Factory pattern?	A design pattern to create objects without specifying the exact class.
+What is the Observer pattern?	A design pattern where an object notifies dependents of changes.
+What is the Strategy pattern?	A design pattern that defines a family of algorithms and makes them interchangeable.
+What is a UML diagram?	A graphical representation of a system’s classes and relationships.
+What is an association in OOP?	A relationship where one class uses another.
+What is a dependency in OOP?	One class depends on another to function.
+What is a composition vs aggregation?	Composition: strong ownership; Aggregation: weak ownership.
+What is an abstract data type (ADT)?	A type defined by its behavior rather than implementation.
+What is a mixin class?	Class that provides methods to other classes through inheritance.
+What is dynamic polymorphism?	Polymorphism resolved at runtime.
+What is static polymorphism?	Polymorphism resolved at compile time.
+What is interface segregation principle?	Clients should not depend on methods they do not use.
+What is single responsibility principle?	Each class should have only one reason to change.
+What is open/closed principle?	Software entities should be open for extension, closed for modification.
+What is Liskov substitution principle?	Subtypes must be substitutable for their base types.
+What is dependency inversion principle?	Depend on abstractions, not concrete classes.
+What is a virtual destructor in C++?	Ensures derived class destructors are called correctly.
+What is late binding?	Decision of method call is deferred to runtime.
+What is early binding?	Method calls are resolved at compile time.
+What is a pure virtual function?	Function with no implementation in base class, must be overridden.
+What is dynamic method dispatch?	Runtime determination of which method to invoke.
+What is a class template in C++?	Blueprint for generating classes with generic types.
+What is a generic class in Java/C#?	Class that works with any data type.
+What is a polymorphic variable?	Variable that can refer to objects of multiple types.
+What is interface implementation in Java?	Class providing concrete methods for all interface methods.
+What is the difference between abstract class and interface?	Abstract class can have implemented methods; Interface cannot (Java 7+) or has default methods.
+What is method hiding?	Subclass defines a static method with the same signature as superclass.
+What is an inner class?	Class defined inside another class.
+What is a nested class?	Another term for inner class; may be static.
+What is a local class?	Class defined inside a method.
+What is a top-level class?	Class defined outside any other class.
+What is an anonymous class?	Class without a name, usually for one-time use.
+What is a friend class in C++?	Class that can access private members of another class.
+What is serialization?	Converting an object into a stream of bytes.
+What is deserialization?	Reconstructing an object from a stream of bytes.
+What is object identity?	Each object has a unique identity, even if state is the same.
+What is object state?	The values of an object’s attributes at a given time.
+What is object behavior?	Methods that define what an object can do.
+What is a prototype-based object?	Object created by cloning another object.
+What is class-based object?	Object created from a class blueprint.
+What is a shallow copy?	Copy of object where nested objects are shared.
+What is a deep copy?	Copy of object where nested objects are duplicated.
+What is a virtual table (vtable)?	Table used by compiler to support dynamic dispatch.
+What is reflection in OOP?	Ability to inspect and modify classes, methods, and fields at runtime.
+What is a sealed class?	Class that cannot be inherited.
+What is final class in Java?	Class that cannot be subclassed.
+What is abstract keyword?	Specifies a class or method cannot be instantiated or must be overridden.
+What is super keyword?	Reference to parent class.
+What is this keyword?	Reference to current object.
+What is a base class?	A class from which other classes are derived.
+What is a derived class?	A class that inherits from another class.
+What is an interface in Java?	A reference type that contains abstract methods.
+What is a default constructor?	A constructor with no parameters.
+What is a parameterized constructor?	A constructor that takes parameters to initialize objects.
+What is a copy constructor in C++?	Creates a new object as a copy of an existing object.
+What is operator overloading?	Defining operators for user-defined classes.
+What is a pure virtual function?	A function in a base class with no implementation.
+What is a virtual function?	A function that can be overridden in a derived class.
+What is the difference between overloading and overriding?	Overloading: same method name, different parameters; Overriding: subclass redefines superclass method.
+What is a static variable?	Variable shared by all objects of a class.
+What is a dynamic object?	Object created at runtime using new keyword.
+What is an instance method?	Method that belongs to an object.
+What is a class method?	Method that belongs to a class rather than object.
+What is the difference between aggregation and composition?	Aggregation: weak ownership; Composition: strong ownership.
+What is an abstract class?	A class that cannot be instantiated and may contain abstract methods.
+What is a singleton class?	A class that allows only one instance to be created.
+What is a prototype pattern?	Creates new objects by copying an existing object.
+What is a factory pattern?	A design pattern for creating objects without specifying exact class.
+What is an observer pattern?	A design pattern where an object notifies dependent objects of changes.
+What is a strategy pattern?	A design pattern to define a family of algorithms and make them interchangeable.
+What is a decorator pattern?	A pattern to add behavior to objects dynamically.
+What is a template class in C++?	A blueprint for creating classes with generic types.
+What is a generic class in Java?	A class that can work with any data type.
+What is method hiding?	Subclass defines a static method with same signature as superclass.
+What is a nested class?	Class defined inside another class.
+What is an inner class?	Class defined inside another class (can access outer class members).
+What is an anonymous class?	Class without a name, usually for one-time use.
+What is a local class?	Class defined inside a method.
+What is a top-level class?	Class defined outside any other class.
+What is a sealed class?	Class that cannot be inherited.
+What is a final class?	Class that cannot be subclassed (Java).
+What is serialization?	Converting an object into a stream of bytes.
+What is deserialization?	Reconstructing an object from a stream of bytes.
+What is object cloning?	Creating a duplicate of an object.
+What is shallow copy?	Copy where nested objects are shared.
+What is deep copy?	Copy where nested objects are fully duplicated.
+What is virtual table (vtable)?	Table used by compiler to support dynamic dispatch.
+What is reflection in OOP?	Ability to inspect and modify classes, methods, and fields at runtime.
+What is Liskov Substitution Principle (LSP)?	Subtypes must be substitutable for their base types.
+What is Open/Closed Principle (OCP)?	Software entities should be open for extension, closed for modification.
+What is Single Responsibility Principle (SRP)?	Each class should have only one reason to change.
+What is Interface Segregation Principle (ISP)?	Clients should not depend on methods they do not use.
+What is Dependency Inversion Principle (DIP)?	Depend on abstractions, not concrete classes.
+What is dynamic polymorphism?	Polymorphism resolved at runtime.
+What is static polymorphism?	Polymorphism resolved at compile time.
+What is method overriding?	Subclass provides its own implementation of a superclass method.
+What is method overloading?	Multiple methods with same name but different parameters.
+What is a virtual destructor in C++?	Ensures derived class destructors are called correctly.
+What is object identity?	Unique identifier of an object, even if state is the same.
+What is object state?	The values of an object’s attributes at a given time.
+What is object behavior?	Methods that define what an object can do.
+What is message passing in OOP?	Objects communicate by calling each other’s methods.
+What is dynamic method dispatch?	Runtime determination of which method to invoke.
+What is a prototype-based object?	Object created by cloning another object.
+What is class-based object?	Object created from a class blueprint.
+What is composition in OOP?	A class contains objects of another class as members.
+What is aggregation in OOP?	A class contains references to objects of another class (weaker relationship than composition).
+What is coupling?	Degree of dependency between classes/modules.
+What is cohesion?	Extent to which a class/module focuses on a single task.
+What is a design pattern?	A reusable solution to a common software problem.
+What is a UML diagram?	Graphical representation of a system’s classes and relationships.
+What is an association in OOP?	A relationship where one class uses another.
+What is a dependency in OOP?	One class depends on another to function.
+What is a mixin class?	Class that provides methods to other classes through inheritance.
+What is a polymorphic variable?	Variable that can refer to objects of multiple types.
+What is interface implementation in Java?	Class providing concrete methods for all interface methods.
+What is abstract keyword?	Specifies a class or method cannot be instantiated or must be overridden.
+What is super keyword?	Reference to parent class.
+What is this keyword?	Reference to current object.
+What is friend function in C++?	Function that can access private/protected members of a class.
+What is final method in Java?	Method that cannot be overridden.
+What is dynamic memory allocation in OOP?	Memory allocated to objects at runtime.
+What is early binding?	Method calls resolved at compile time.
+What is late binding?	Method calls resolved at runtime.
+What is object serialization?	Converting an object into a stream of bytes for storage or transmission.
+What is object deserialization?	Reconstructing an object from serialized data.
+What is a top-level class?	Class defined outside any other class.
+What is a nested static class?	Static class defined inside another class.
+What is an inner class in Java?	Class defined inside another class with access to outer members.
+What is method signature?	Method name with parameter types.
+What is interface segregation?	Dividing interfaces so clients only implement what they use.
+What is a virtual function table (vtable)?	Table supporting dynamic method dispatch in C++.
+What is an abstract property?	Property declared in abstract class with no implementation.
+What is multiple inheritance?	A class inherits from more than one class.
+What is single inheritance?	A class inherits from only one class.
+What is multilevel inheritance?	Chain of inheritance from base to derived classes.
+What is hierarchical inheritance?	Multiple classes inherit from the same base class.
+What is hybrid inheritance?	Combination of two or more inheritance types.
+What is method hiding?	Subclass defines a static method with same signature as superclass.
+What is anonymous object?	Object without a reference variable.
+What is copy constructor?	Creates a new object as a copy of an existing object.
+What is dynamic object creation?	Creating objects at runtime using new keyword.
+What is abstract method?	Method without implementation in abstract class.
+What is class template in C++?	A blueprint for generating classes with generic types.
+What is generic class in Java/C#?	Class that works with any data type.
+What is interface in C#?	Defines a contract with method signatures but no implementation.
+What is abstract class in Java?	Class that cannot be instantiated and may contain abstract methods.
+What is object cloning in Java?	Creating a duplicate of an object using clone() method.
+What is shallow copy in Java?	Copy where nested objects are shared between original and copy.
+What is deep copy in Java?	Copy where nested objects are fully duplicated.
+What is dynamic binding in Java?	Method calls resolved at runtime.
+What is static binding in Java?	Method calls resolved at compile time.
+What is message passing in Java?	Objects communicate by calling each other’s methods.
+What is virtual function in C++?	Function in base class that can be overridden in derived class.
+What is pure virtual function in C++?	Function with no implementation in base class; must be overridden.
+What is friend class in C++?	Class that can access private members of another class.
+What is friend function in C++?	Function that can access private/protected members of a class.
+What is constructor overloading in C++?	Multiple constructors with different parameter lists.
+What is destructor in C++?	Special method called when an object is destroyed.
+What is this keyword in Java?	Reference to the current object instance.
+What is super keyword in Java?	Reference to parent class.
+What is final keyword in Java?	Prevents modification: class cannot be subclassed, method cannot be overridden, variable cannot be changed.
+What is abstract keyword in Java?	Declares a class or method as abstract.
+What is sealed class in C#?	Class that cannot be inherited.
+What is virtual method in C#?	Method that can be overridden in derived class.
+What is override keyword in C#?	Used to override a base class virtual method.
+What is base keyword in C#?	Reference to the parent class.
+What is polymorphism in C#?	Same method can behave differently based on object type.
+What is interface in Python?	Protocol that defines methods a class must implement.
+What is multiple inheritance in Python?	Class inherits from more than one parent class.
+What is single inheritance in Python?	Class inherits from only one parent class.
+What is super() in Python?	Calls method from parent class.
+What is self in Python?	Reference to current object instance.
+What is encapsulation in Python?	Hiding internal data using private/protected variables and providing getter/setter methods.
+What is abstraction in Python?	Hiding implementation details using abstract base classes (ABC).
+What is method overriding in Python?	Subclass provides its own version of a method from parent class.
+What is method overloading in Python?	Not natively supported; simulated by default arguments or variable arguments.
+What is constructor in Python?	Special method __init__ used to initialize object.
+What is destructor in Python?	Special method __del__ called when object is about to be destroyed.
+What is class variable in Python?	Variable shared among all instances of the class.
+What is instance variable in Python?	Variable unique to each object instance.
+What is a singleton class in Python?	Class that allows only one instance to exist.
+What is multiple inheritance problem?	Diamond problem; ambiguity arises when multiple parents have same method.
+What is MRO in Python?	Method Resolution Order; determines the order in which base classes are searched.
+What is a metaclass in Python?	Class of a class; defines behavior of classes.
+What is object identity in Python?	Unique identifier of an object (id() function).
+What is object state in Python?	Values of an object’s attributes.
+What is object behavior in Python?	Methods of the object.
+What is serialization in Python?	Converting object into a byte stream using pickle or json.
+What is deserialization in Python?	Reconstructing object from serialized data.
+What is decorator pattern in Python?	Pattern to add behavior to functions or objects dynamically.
+What is dynamic object creation in Python?	Creating object instances at runtime.
+What is operator overloading in Python?	Defining behavior of operators for user-defined classes.
+What is __str__ method in Python?	Returns string representation of object.
+What is __repr__ method in Python?	Returns official string representation of object.
+What is __eq__ method in Python?	Defines equality comparison between objects.
+What is __lt__ method in Python?	Defines less-than comparison between objects.
+What is __add__ method in Python?	Defines behavior of + operator for objects.
+What is object cloning in Python?	Creating duplicate object using copy module.
+What is shallow copy in Python?	Copy where nested objects are shared.
+What is deep copy in Python?	Copy where nested objects are fully duplicated.
+What is dynamic method dispatch in Python?	Determining which method to invoke at runtime (via polymorphism).
+What is prototype-based programming?	Creating new objects by cloning existing objects.
+What is class-based programming?	Creating objects based on class blueprints.
+What is aggregation in Python?	Class contains references to other objects (weak relationship).
+What is composition in Python?	Class contains objects of other class (strong relationship).
+What is interface vs abstract class in Python?	Interface: defines required methods; Abstract class: may include implemented methods.
+What is open/closed principle in Python?	Software entities open for extension, closed for modification.
+What is single responsibility principle in Python?	Class should have only one reason to change.
+What is Liskov substitution principle in Python?	Subtypes must be substitutable for base types.
+What is dependency inversion principle in Python?	Depend on abstractions, not concrete classes.
+What is interface segregation principle in Python?	Clients should not depend on methods they do not use.
+What is method signature in Python?	Method name with parameter list.
+What is inner class in Python?	Class defined inside another class.
+What is local class in Python?	Class defined inside a function/method.
+What is anonymous object in Python?	Object created without a reference variable.
+What is dynamic attribute addition in Python?	Adding attributes to object at runtime.
+What is static method in Python?	Method that belongs to class, not instance, marked with @staticmethod.
+What is class method in Python?	Method that belongs to class, marked with @classmethod.
+What is operator overloading in C++?	Defining behavior of operators for user-defined classes.
+What is friend function in C++?	Function with access to private/protected members of a class.
+What is virtual destructor in C++?	Ensures derived class destructors are called correctly.
+What is pure virtual function in C++?	Function with no implementation in base class, must be overridden.
+What is abstract class in C++?	Class that cannot be instantiated and may contain pure virtual functions.
+What is multiple inheritance in C++?	Class inherits from more than one parent class.
+What is single inheritance in C++?	Class inherits from only one parent class.
+What is multilevel inheritance in C++?	Chain of inheritance from base to derived classes.
+What is hierarchical inheritance in C++?	Multiple classes inherit from same base class.
+What is hybrid inheritance in C++?	Combination of two or more inheritance types.
+What is constructor in C++?	Special function called when object is created.
+What is destructor in C++?	Special function called when object is destroyed.
+What is copy constructor in C++?	Creates a new object as a copy of an existing object.
+What is default constructor in C++?	Constructor with no parameters.
+What is parameterized constructor in C++?	Constructor with parameters to initialize objects.
+What is this pointer in C++?	Pointer that points to current object.
+What is super keyword in C++?	Used to access base class members (via scope resolution).
+What is virtual table (vtable) in C++?	Table used by compiler to support dynamic dispatch.
+What is dynamic memory allocation in C++?	Memory allocated at runtime using new keyword.
+What is early binding in C++?	Method calls resolved at compile time.
+What is late binding in C++?	Method calls resolved at runtime.
+What is serialization in C++?	Converting object to byte stream.
+What is deserialization in C++?	Reconstructing object from byte stream.
+What is object-oriented design (OOD)?	Process of planning a system of interacting objects to solve a problem.
+What is object-oriented analysis (OOA)?	Analyzing requirements and modeling them as objects.
+What is the difference between OOA and OOD?	OOA focuses on modeling requirements; OOD focuses on implementing solutions.
+What is use case in OOP?	A description of how a user interacts with the system.
+What is class diagram?	UML diagram showing classes, attributes, methods, and relationships.
+What is sequence diagram?	UML diagram showing interaction between objects over time.
+What is activity diagram?	UML diagram showing workflow or process steps.
+What is state diagram?	UML diagram showing object states and transitions.
+What is collaboration diagram?	UML diagram showing object interactions.
+What is aggregation in UML?	Weak “has-a” relationship between classes.
+What is composition in UML?	Strong “has-a” relationship; lifecycle dependent on parent.
+What is association in UML?	General relationship between classes.
+What is dependency in UML?	Indicates that one class depends on another.
+What is multiplicity in UML?	Specifies number of instances in a relationship.
+What is abstract class in UML?	Class that cannot be instantiated, may contain abstract methods.
+What is interface in UML?	Defines a set of methods that implementing classes must provide.
+What is object diagram in UML?	Shows objects and their relationships at a particular moment.
+What is method overloading in Java?	Multiple methods with same name but different parameters in same class.
+What is method overriding in Java?	Subclass provides its own implementation of a superclass method.
+What is static method in Java?	Method belonging to class rather than instance.
+What is final method in Java?	Method that cannot be overridden.
+What is final class in Java?	Class that cannot be subclassed.
+What is final variable in Java?	Variable whose value cannot be changed once assigned.
+What is abstract method in Java?	Method declared without implementation; must be overridden.
+What is dynamic method dispatch in Java?	Runtime determination of which method to call based on object type.
+What is instanceof operator in Java?	Checks if object is instance of a particular class.
+What is super() in Java?	Calls parent class constructor.
+What is this() in Java?	Calls another constructor in same class.
+What is object cloning in Java?	Creating a duplicate of an object using clone() method.
+What is shallow copy in Java?	Copy where nested objects are shared.
+What is deep copy in Java?	Copy where nested objects are fully duplicated.
+What is serialization in Java?	Converting object into byte stream using Serializable interface.
+What is deserialization in Java?	Reconstructing object from byte stream.
+What is multiple inheritance in Java?	Java does not support multiple inheritance for classes; can use interfaces.
+What is interface in Java?	Reference type containing abstract methods (contract for classes).
+What is default method in Java interface?	Method with default implementation (Java 8+).
+What is static method in Java interface?	Method that belongs to interface, not instance.
+What is adapter pattern?	Pattern to convert interface of a class into another interface clients expect.
+What is decorator pattern?	Pattern to add behavior to objects dynamically.
+What is strategy pattern?	Pattern to define a family of algorithms and make them interchangeable.
+What is singleton pattern?	Pattern to ensure only one instance of a class exists.
+What is factory method pattern?	Creates objects without specifying the exact class.
+What is observer pattern?	Object notifies dependents when its state changes.
+What is prototype pattern?	Creates new objects by cloning existing objects.
+What is iterator pattern?	Provides a way to access elements of a collection sequentially.
+What is command pattern?	Encapsulates a request as an object, allowing parameterization.
+What is bridge pattern?	Decouples abstraction from implementation so they can vary independently.
+What is facade pattern?	Provides a simplified interface to a complex system.
+What is mediator pattern?	Encapsulates object interaction, reducing direct dependencies.
+What is state pattern?	Allows object behavior to change based on internal state.
+What is visitor pattern?	Separates algorithm from objects it operates on.
+What is template method pattern?	Defines skeleton of algorithm, allowing subclasses to override steps.
+What is flyweight pattern?	Reduces memory usage by sharing common data among objects.
+What is chain of responsibility pattern?	Passes request along a chain of handlers until processed.
+What is MVC pattern?	Separates application into Model, View, Controller components.
+What is MVP pattern?	Separates application into Model, View, Presenter components.
+What is MVVM pattern?	Separates application into Model, View, ViewModel components.
+What is SOLID principles?	Five principles (SRP, OCP, LSP, ISP, DIP) for good object-oriented design.
+What is coupling in OOP design?	Level of dependency between classes/modules.
+What is cohesion in OOP design?	Extent to which a class/module focuses on a single task.
+What is high cohesion?	Class has focused responsibility and related methods.
+What is low cohesion?	Class has unrelated methods and responsibilities.
+What is tight coupling?	Classes are highly dependent on each other.
+What is loose coupling?	Classes have minimal dependencies, easier to maintain.
+What is role of UML in OOP?	Helps visualize system design and relationships between classes.
+What is object responsibility?	Tasks and duties assigned to an object.
+What is interface responsibility?	Defines actions an object implementing the interface must perform.
+What is encapsulation principle?	Hide data and provide controlled access through methods.
+What is abstraction principle?	Hide implementation details, show only essential features.
+What is inheritance principle?	Allows code reuse by deriving new classes from existing ones.
+What is polymorphism principle?	Same interface, different underlying implementation.
+What is object life cycle?	Creation, usage, and destruction of an object.
+What is garbage collection in Java?	Automatic memory management for unused objects.
+What is reference counting?	Technique to track number of references to an object.
+What is memory leak in OOP?	Objects no longer used but still occupy memory.
+What is object pool pattern?	Reuses objects from a fixed pool instead of creating new ones.
+What is lazy initialization?	Delay object creation until it is needed.
+What is eager initialization?	Object is created at the time of class loading.
+What is dependency injection?	Providing dependencies to a class from external sources.
+What is inversion of control (IoC)?	Decoupling object creation and dependency management.
+What is observer in design patterns?	Object that gets notified of changes in another object.
+What is subject in observer pattern?	Object being observed.
+What is mediator in mediator pattern?	Manages communication between objects.
+What is strategy in strategy pattern?	Encapsulates algorithm behavior.
+What is state in state pattern?	Object behavior changes based on internal state.
+What is command in command pattern?	Encapsulates a request as an object.
+What is iterator in iterator pattern?	Provides sequential access to elements in a collection.
+What is adapter in adapter pattern?	Converts interface of a class to another interface.
+What is facade in facade pattern?	Simplifies access to a complex system.
+What is bridge in bridge pattern?	Decouples abstraction from implementation.
+What is template method in template pattern?	Defines skeleton of algorithm, allowing subclass to implement steps.
+What is prototype in prototype pattern?	Creates new objects by cloning existing ones.
+What is flyweight in flyweight pattern?	Reduces memory usage by sharing objects.
+What is visitor in visitor pattern?	Separates algorithm from objects it operates on.
+What is chain of responsibility in chain pattern?	Passes request along a chain until processed.
+What is MVC?	Model-View-Controller architectural pattern.
+What is SQL?	Structured Query Language used to interact with databases.
+What is a database?	Collection of organized data.
+What is a table in SQL?	Collection of rows and columns in a database.
+What is a primary key?	Column(s) that uniquely identify each row in a table.
+What is a foreign key?	Column(s) that establish a link between two tables.
+What is a candidate key?	A column, or combination of columns, that can uniquely identify rows.
+What is a unique key?	Key constraint that ensures all values in a column are unique.
+What is an index?	Database structure that improves query performance.
+What is a view?	Virtual table based on a SQL query.
+What is a stored procedure?	Predefined SQL code that can be executed multiple times.
+What is a trigger?	SQL code automatically executed in response to certain events.
+What is a schema?	Organized collection of database objects like tables and views.
+What is normalization?	Process of organizing data to reduce redundancy.
+What is denormalization?	Combining tables to improve performance, often sacrificing normalization.
+What is a join in SQL?	Combining rows from two or more tables based on related columns.
+What is INNER JOIN?	Returns rows that have matching values in both tables.
+What is LEFT JOIN?	Returns all rows from left table and matched rows from right table.
+What is RIGHT JOIN?	Returns all rows from right table and matched rows from left table.
+What is FULL OUTER JOIN?	Returns all rows when there is a match in one of the tables.
+What is CROSS JOIN?	Returns the Cartesian product of two tables.
+What is SELF JOIN?	Joining a table with itself.
+What is UNION in SQL?	Combines results of two queries into a single result set, removing duplicates.
+What is UNION ALL in SQL?	Combines results of two queries into a single result set, including duplicates.
+What is INTERSECT in SQL?	Returns only the common records from two queries.
+What is MINUS/EXCEPT in SQL?	Returns records from first query not present in second query.
+What is a subquery?	Query nested inside another query.
+What is a correlated subquery?	Subquery that references columns from the outer query.
+What is a derived table?	Temporary table created from a subquery in the FROM clause.
+What is a CTE?	Common Table Expression; temporary named result set.
+What is DDL in SQL?	Data Definition Language (CREATE, ALTER, DROP).
+What is DML in SQL?	Data Manipulation Language (INSERT, UPDATE, DELETE).
+What is DCL in SQL?	Data Control Language (GRANT, REVOKE).
+What is TCL in SQL?	Transaction Control Language (COMMIT, ROLLBACK, SAVEPOINT).
+What is INSERT in SQL?	Statement used to add rows to a table.
+What is UPDATE in SQL?	Statement used to modify existing rows.
+What is DELETE in SQL?	Statement used to remove rows from a table.
+What is SELECT in SQL?	Statement used to retrieve data from a table.
+What is WHERE clause?	Filters rows based on a condition.
+What is GROUP BY?	Groups rows sharing a property for aggregate functions.
+What is HAVING clause?	Filters groups after GROUP BY.
+What is ORDER BY?	Sorts the result set in ascending or descending order.
+What is DISTINCT in SQL?	Removes duplicate rows from the result set.
+What is COUNT() function?	Returns the number of rows.
+What is SUM() function?	Returns the total sum of a numeric column.
+What is AVG() function?	Returns the average value of a numeric column.
+What is MIN() function?	Returns the smallest value in a column.
+What is MAX() function?	Returns the largest value in a column.
+What is LIKE operator?	Used for pattern matching in strings.
+What is IN operator?	Checks if a value matches any value in a list.
+What is BETWEEN operator?	Checks if a value is within a range.
+What is IS NULL operator?	Checks if a column contains NULL.
+What is NOT NULL constraint?	Ensures a column cannot have NULL values.
+What is CHECK constraint?	Enforces a condition on column values.
+What is DEFAULT constraint?	Provides a default value for a column.
+What is AUTO_INCREMENT in SQL?	Automatically generates sequential numbers for a column (MySQL).
+What is SEQUENCE in SQL?	Generates unique numbers for a column (Oracle/PostgreSQL).
+What is transaction in SQL?	Sequence of operations treated as a single unit.
+What is COMMIT in SQL?	Saves all changes made in the current transaction.
+What is ROLLBACK in SQL?	Undoes changes made in the current transaction.
+What is SAVEPOINT in SQL?	Marks a point within a transaction to roll back to.
+What is ACID property in databases?	Atomicity, Consistency, Isolation, Durability of transactions.
+What is isolation level in SQL?	Controls visibility of changes made by one transaction to others.
+What is lock in SQL?	Mechanism to prevent concurrent access issues.
+What is deadlock in SQL?	Situation where two or more transactions wait indefinitely for each other’s locks.
+What is a stored function in SQL?	Predefined SQL code that returns a value.
+What is cursor in SQL?	Pointer to traverse through rows returned by a query.
+What is trigger in SQL?	SQL code automatically executed in response to events like INSERT, UPDATE, DELETE.
+What is normalization forms?	1NF, 2NF, 3NF, BCNF; rules for structuring tables to remove redundancy.
+What is denormalization?	Combining tables to improve query performance.
+What is data integrity?	Accuracy and consistency of data in a database.
+What is referential integrity?	Ensures foreign key values always refer to valid primary key values.
+What is composite key?	Key made of two or more columns to uniquely identify a row.
+What is surrogate key?	Artificial key assigned to uniquely identify a row.
+What is natural key?	Key derived from real-world data to uniquely identify a row.
+What is index in SQL?	Database structure to improve query performance.
+What is clustered index?	Determines physical order of rows in a table.
+What is non-clustered index?	Separate structure storing pointers to table rows.
+What is full-text index?	Index used for searching textual data efficiently.
+What is query optimization?	Process of improving query performance.
+What is EXPLAIN in SQL?	Shows execution plan of a query.
+What is subquery vs join?	Subquery: nested query; Join: combines tables directly.
+What is inner query?	Subquery placed inside another query.
+What is correlated query?	Subquery referencing outer query columns.
+What is temp table?	Temporary table for intermediate calculations.
+What is view vs table?	View: virtual table from query; Table: physical storage of data.
+What is materialized view?	View that stores data physically for faster access.
+What is cascade delete?	Automatically deletes dependent rows when parent is deleted.
+What is cascade update?	Automatically updates dependent rows when parent is updated.
+What is GRANT in SQL?	Provides privileges to users.
+What is REVOKE in SQL?	Removes privileges from users.
+What is user-defined function (UDF)?	Function created by user to perform tasks.
+What is database trigger?	SQL code executed automatically on table events.
+What is OLTP?	Online Transaction Processing; supports real-time transactions.
+What is OLAP?	Online Analytical Processing; supports data analysis and reporting.
+What is data warehouse?	Central repository of integrated data for analysis.
+What is join vs union?	Join: combines columns from tables; Union: combines rows from queries.
+What is inner join vs outer join?	Inner: matching rows only; Outer: includes unmatched rows.
+What is self join?	Joining table with itself.
+What is cross join?	Returns Cartesian product of two tables.
+What is case statement in SQL?	Conditional expression to return values based on conditions.
+What is coalesce function?	Returns first non-null value from list.
+What is nullif function?	Returns NULL if two expressions are equal.
+What is row_number() function?	Assigns sequential number to rows in a result set.
+What is rank() function?	Assigns rank to rows, leaving gaps for ties.
+What is dense_rank() function	Assigns rank to rows without gaps for ties.
+What is partition by in SQL?	Divides result set into partitions for window functions.
+What is over() clause in SQL?	Defines window for aggregate/window functions.
+What is having vs where?	Where filters rows before grouping; Having filters groups after grouping.
+What is union vs union all?	Union removes duplicates; Union All keeps duplicates.
+What is truncate vs delete?	Truncate removes all rows faster, cannot rollback; Delete removes rows conditionally, can rollback.
+What is primary key vs unique key?	Primary: unique + not null; Unique: unique, can be null.
+What is inner join vs left join?	Inner: only matching rows; Left: all left rows + matched right rows.
+What is right join vs full outer join?	Right: all right rows + matched left rows; Full outer: all rows from both tables.
+What is correlated subquery vs regular subquery?	Correlated: references outer query; Regular: independent.
